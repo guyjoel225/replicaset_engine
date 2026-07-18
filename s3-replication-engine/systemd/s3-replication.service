@@ -1,0 +1,33 @@
+[Unit]
+
+Description=S3 Replication Manager Engine
+
+After=network-online.target
+
+
+
+[Service]
+
+Type=simple
+
+
+WorkingDirectory=/opt/s3-replication-engine
+
+
+ExecStart=/opt/s3-replication-engine/launcher.sh jobs.txt
+
+
+Restart=on-failure
+
+
+RestartSec=30
+
+
+
+User=root
+
+
+
+[Install]
+
+WantedBy=multi-user.target

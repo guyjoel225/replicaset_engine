@@ -1,0 +1,9 @@
+# SOURCE DESTINATION
+
+huawei:production hcs:backup01
+
+huawei:production hcs:backup02
+
+huawei:production scality:archive
+
+minio:data aws:backup

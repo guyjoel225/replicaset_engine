@@ -1,0 +1,24 @@
+##############################################
+# S3 Replication Maintenance
+##############################################
+
+
+# Nettoyage tous les jours à 01h00
+
+0 1 * * *
+/opt/s3-replication-engine/deep_sync.sh --cleanup
+
+
+
+# Archive logs dimanche 02h00
+
+0 2 * * 0
+/opt/s3-replication-engine/deep_sync.sh --archive
+
+
+
+# Backup configuration dimanche 03h00
+
+0 3 * * 0
+/opt/s3-replication-engine/deep_sync.sh --backup
+
