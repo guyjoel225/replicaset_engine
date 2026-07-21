@@ -1,0 +1,17 @@
+=====================================================================
+DÉBUT DE LA SYNCHRONISATION : 2026-07-21 11:41:57
+Source      : huawei-obs-1:test-rep-1
+Destination : huawei-obs-2:test-rep-3
+=====================================================================
+2026/07/21 11:41:57 INFO  : mon_dossier/nook.txt: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/test_gos.txt: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/task_debug.txt: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/diagnostic_ram_pros.txt: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/pwahelper.exe: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/msedge_proxy.exe: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/msedge.exe: Copied (new)
+2026/07/21 11:41:57 INFO  : mon_dossier/chrome.exe: Copied (new)
+2026/07/21 11:41:57 INFO  :    13.637 MiB / 13.637 MiB, 100%, 0 B/s, ETA -
+=====================================================================
+DEEP SYNC TERMINÉ AVEC SUCCÈS à 2026-07-21 11:41:57
+=====================================================================

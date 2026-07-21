@@ -1,9 +1,5 @@
-# SOURCE DESTINATION
+# SOURCE:BUCKET                     DESTINATION:BUCKET
 
-huawei:production hcs:backup01
-
-huawei:production hcs:backup02
-
-huawei:production scality:archive
-
-minio:data aws:backup
+huawei-obs-1:test-rep-1 huawei-obs-2:test-rep-2
+huawei-obs-1:test-rep-1 huawei-obs-2:test-rep-3
+huawei-obs-1:test-rep-1 huawei-obs-2:test-rep-4

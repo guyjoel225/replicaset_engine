@@ -1,0 +1,10 @@
+2026-07-21 18:15:14 - Début réplication : huawei-obs-1:test-rep-1 -> huawei-obs-2:test-rep-3
+2026/07/21 18:15:14 INFO  : mon_dossier/diagnostic_ram_pros.txt: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/task_debug.txt: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/test_gos.txt: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/nook.txt: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/msedge_proxy.exe: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/pwahelper.exe: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/chrome.exe: Copied (new)
+2026/07/21 18:15:14 INFO  : mon_dossier/msedge.exe: Copied (new)
+2026/07/21 18:15:14 INFO  :    13.637 MiB / 13.637 MiB, 100%, 0 B/s, ETA -

@@ -1,60 +1,9 @@
 #!/bin/bash
-
-
-##############################################
-# SECURITY
-##############################################
-
-
-security_check()
-{
-
-
-if [ "$ENABLE_SECURITY" != "true" ]
-
-then
-
-return
-
-fi
-
-
-
-log_notice "Security validation"
-
-
-
-for REMOTE in "$SOURCE" "$DESTINATION"
-
-do
-
-
-NAME=${REMOTE%%:*}
-
-
-
-$RCLONE_BIN listremotes \
---config="$RCLONE_CONFIG" \
-| grep -q "^${NAME}:"
-
-
-
-if [ $? -ne 0 ]
-
-then
-
-log_error "Unknown remote $NAME"
-
-exit 1
-
-fi
-
-
-done
-
-
-
-log_success "Security validation OK"
-
-
+verifier_securite_secrets() {
+    # Vérification des droits du fichier d'environnement (Doit être 600)
+    local PERMS=$(stat -c "%a" "$ENGINE_DIR/config.env" 2>/dev/null)
+    if [ "$PERMS" != "600" ]; then
+        echo "[ATTENTION SÉCURITÉ] Les permissions de config.env sont trop larges ($PERMS). Correction en cours..."
+        chmod 600 "$ENGINE_DIR/config.env"
+    fi
 }
